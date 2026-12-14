@@ -1,3 +1,7 @@
+# Dependency Resolution
+update:
+  githubActions: true
+
 # CLI Settings
 pmOnFail: ignore
 
